@@ -1,0 +1,7 @@
+== 실행 환경
+date: Sun Dec 13 08:05:36 UTC 2026
+cpu: AMD EPYC 7763 64-Core Processor
+cores: 2
+os: Ubuntu 24.04.5 LTS
+gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+python: Python 3.14.2
